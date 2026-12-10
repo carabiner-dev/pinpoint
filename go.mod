@@ -6,7 +6,7 @@ require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/carabiner-dev/command v0.3.4
 	github.com/carabiner-dev/github v0.2.4
-	github.com/carabiner-dev/termtable v1.1.1
+	github.com/carabiner-dev/termtable v1.1.2
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/google/uuid v1.6.0
 	github.com/in-toto/attestation v1.2.0
