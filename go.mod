@@ -4,7 +4,7 @@ go 1.26.5
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
-	github.com/carabiner-dev/command v0.3.4
+	github.com/carabiner-dev/command v0.3.5
 	github.com/carabiner-dev/github v0.2.4
 	github.com/carabiner-dev/termtable v1.1.2
 	github.com/go-git/go-git/v5 v5.19.4
@@ -47,7 +47,7 @@ require (
 	github.com/olekukonko/ll v0.1.6 // indirect
 	github.com/olekukonko/tablewriter v1.1.5 // indirect
 	github.com/pjbgf/sha1cd v0.8.0 // indirect
-	github.com/policylabs/signer v0.6.4 // indirect
+	github.com/policylabs/signer v0.7.0 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/samber/lo v1.53.0 // indirect
 	github.com/samber/slog-common v0.21.0 // indirect
